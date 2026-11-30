@@ -1,0 +1,22 @@
+{
+    "usp": {
+        "homepage": "https://www5.usp.br",
+        "library_url": "https://dedalus.usp.br"
+    },
+    "unicamp":{
+        "homepage": "https://www.unicamp.br",
+        "library_url": "https://acervus.unicamp.br"
+    },
+    "ufmg": {
+        "homepage": "https://www.ufmg.br/",
+        "library_url": "https://catalogobiblioteca.ufmg.br/"
+    },
+    "ufrgs": {
+        "homepage": "https://www.ufrgs.br/",
+        "library_url": "https://www.ufrgs.br/bibliotecas/"
+    },
+    "ufv": {
+        "homepage": "https://www.ufv.br/",
+        "library_url": "https://pergamum.ufv.br/"
+    }
+}

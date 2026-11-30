@@ -1,0 +1,11 @@
+university,flow,duration_seconds,clicks,keystrokes
+usp,candidate_flow,24.13,3,0
+usp,researcher_flow,7.43,2,27
+unicamp,candidate_flow,8.08,2,0
+unicamp,researcher_flow,14.5,2,27
+ufmg,candidate_flow,9.44,2,0
+ufmg,researcher_flow,9.64,2,27
+ufrgs,candidate_flow,17.35,2,0
+ufrgs,researcher_flow,12.72,2,27
+ufv,candidate_flow,22.76,2,0
+ufv,researcher_flow,8.5,2,27

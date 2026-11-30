@@ -1,0 +1,233 @@
+university,flow,step,violation_id,impact,description
+usp,candidate_flow,homepage,html-has-lang,serious,Ensure every HTML document has a lang attribute
+usp,candidate_flow,homepage,landmark-one-main,moderate,Ensure the document has a main landmark
+usp,candidate_flow,homepage,meta-viewport,moderate,"Ensure <meta name=""viewport""> does not disable text scaling and zooming"
+usp,candidate_flow,homepage,page-has-heading-one,moderate,"Ensure that the page, or at least one of its frames contains a level-one heading"
+usp,candidate_flow,homepage,region,moderate,Ensure all page content is contained by landmarks
+usp,candidate_flow,admission_page,html-has-lang,serious,Ensure every HTML document has a lang attribute
+usp,candidate_flow,admission_page,landmark-one-main,moderate,Ensure the document has a main landmark
+usp,candidate_flow,admission_page,meta-viewport,moderate,"Ensure <meta name=""viewport""> does not disable text scaling and zooming"
+usp,candidate_flow,admission_page,page-has-heading-one,moderate,"Ensure that the page, or at least one of its frames contains a level-one heading"
+usp,candidate_flow,admission_page,region,moderate,Ensure all page content is contained by landmarks
+usp,candidate_flow,edital_page,html-has-lang,serious,Ensure every HTML document has a lang attribute
+usp,candidate_flow,edital_page,landmark-one-main,moderate,Ensure the document has a main landmark
+usp,candidate_flow,edital_page,meta-viewport,moderate,"Ensure <meta name=""viewport""> does not disable text scaling and zooming"
+usp,candidate_flow,edital_page,page-has-heading-one,moderate,"Ensure that the page, or at least one of its frames contains a level-one heading"
+usp,candidate_flow,edital_page,region,moderate,Ensure all page content is contained by landmarks
+usp,researcher_flow,library_home,html-has-lang,serious,Ensure every HTML document has a lang attribute
+usp,researcher_flow,library_home,label,critical,Ensure every form element has a label
+usp,researcher_flow,library_home,landmark-one-main,moderate,Ensure the document has a main landmark
+usp,researcher_flow,library_home,page-has-heading-one,moderate,"Ensure that the page, or at least one of its frames contains a level-one heading"
+usp,researcher_flow,library_home,region,moderate,Ensure all page content is contained by landmarks
+usp,researcher_flow,library_home,select-name,critical,Ensure select element has an accessible name
+usp,researcher_flow,validation_error_state,html-has-lang,serious,Ensure every HTML document has a lang attribute
+usp,researcher_flow,validation_error_state,landmark-one-main,moderate,Ensure the document has a main landmark
+usp,researcher_flow,validation_error_state,page-has-heading-one,moderate,"Ensure that the page, or at least one of its frames contains a level-one heading"
+usp,researcher_flow,search_results,empty-table-header,minor,Ensure table headers have discernible text
+usp,researcher_flow,search_results,html-has-lang,serious,Ensure every HTML document has a lang attribute
+usp,researcher_flow,search_results,image-alt,critical,Ensure <img> elements have alternative text or a role of none or presentation
+usp,researcher_flow,search_results,label,critical,Ensure every form element has a label
+usp,researcher_flow,search_results,landmark-one-main,moderate,Ensure the document has a main landmark
+usp,researcher_flow,search_results,link-name,serious,Ensure links have discernible text
+usp,researcher_flow,search_results,page-has-heading-one,moderate,"Ensure that the page, or at least one of its frames contains a level-one heading"
+usp,researcher_flow,search_results,region,moderate,Ensure all page content is contained by landmarks
+usp,researcher_flow,search_results,select-name,critical,Ensure select element has an accessible name
+usp,researcher_flow,book_details,empty-table-header,minor,Ensure table headers have discernible text
+usp,researcher_flow,book_details,html-has-lang,serious,Ensure every HTML document has a lang attribute
+usp,researcher_flow,book_details,image-alt,critical,Ensure <img> elements have alternative text or a role of none or presentation
+usp,researcher_flow,book_details,label,critical,Ensure every form element has a label
+usp,researcher_flow,book_details,landmark-one-main,moderate,Ensure the document has a main landmark
+usp,researcher_flow,book_details,link-name,serious,Ensure links have discernible text
+usp,researcher_flow,book_details,page-has-heading-one,moderate,"Ensure that the page, or at least one of its frames contains a level-one heading"
+usp,researcher_flow,book_details,region,moderate,Ensure all page content is contained by landmarks
+usp,researcher_flow,book_details,select-name,critical,Ensure select element has an accessible name
+unicamp,candidate_flow,homepage,color-contrast,serious,Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+unicamp,candidate_flow,homepage,image-redundant-alt,minor,Ensure image alternative is not repeated as text
+unicamp,candidate_flow,homepage,landmark-unique,moderate,Ensure landmarks are unique
+unicamp,candidate_flow,homepage,link-in-text-block,serious,Ensure links are distinguished from surrounding text in a way that does not rely on color
+unicamp,candidate_flow,homepage,link-name,serious,Ensure links have discernible text
+unicamp,candidate_flow,homepage,region,moderate,Ensure all page content is contained by landmarks
+unicamp,candidate_flow,admission_page,image-alt,critical,Ensure <img> elements have alternative text or a role of none or presentation
+unicamp,candidate_flow,admission_page,landmark-one-main,moderate,Ensure the document has a main landmark
+unicamp,candidate_flow,admission_page,landmark-unique,moderate,Ensure landmarks are unique
+unicamp,candidate_flow,admission_page,link-name,serious,Ensure links have discernible text
+unicamp,candidate_flow,admission_page,page-has-heading-one,moderate,"Ensure that the page, or at least one of its frames contains a level-one heading"
+unicamp,candidate_flow,admission_page,region,moderate,Ensure all page content is contained by landmarks
+unicamp,candidate_flow,edital_page,aria-allowed-role,minor,Ensure role attribute has an appropriate value for the element
+unicamp,candidate_flow,edital_page,color-contrast,serious,Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+unicamp,candidate_flow,edital_page,heading-order,moderate,Ensure the order of headings is semantically correct
+unicamp,candidate_flow,edital_page,image-alt,critical,Ensure <img> elements have alternative text or a role of none or presentation
+unicamp,candidate_flow,edital_page,landmark-one-main,moderate,Ensure the document has a main landmark
+unicamp,candidate_flow,edital_page,landmark-unique,moderate,Ensure landmarks are unique
+unicamp,candidate_flow,edital_page,link-name,serious,Ensure links have discernible text
+unicamp,candidate_flow,edital_page,region,moderate,Ensure all page content is contained by landmarks
+unicamp,researcher_flow,library_home,color-contrast,serious,Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+unicamp,researcher_flow,library_home,landmark-unique,moderate,Ensure landmarks are unique
+unicamp,researcher_flow,library_home,link-name,serious,Ensure links have discernible text
+unicamp,researcher_flow,library_home,region,moderate,Ensure all page content is contained by landmarks
+unicamp,researcher_flow,library_home,skip-link,moderate,Ensure all skip links have a focusable target
+unicamp,researcher_flow,validation_error_state,color-contrast,serious,Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+unicamp,researcher_flow,validation_error_state,landmark-unique,moderate,Ensure landmarks are unique
+unicamp,researcher_flow,validation_error_state,link-name,serious,Ensure links have discernible text
+unicamp,researcher_flow,validation_error_state,region,moderate,Ensure all page content is contained by landmarks
+unicamp,researcher_flow,validation_error_state,skip-link,moderate,Ensure all skip links have a focusable target
+unicamp,researcher_flow,search_results,color-contrast,serious,Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+unicamp,researcher_flow,search_results,landmark-unique,moderate,Ensure landmarks are unique
+unicamp,researcher_flow,search_results,link-name,serious,Ensure links have discernible text
+unicamp,researcher_flow,search_results,region,moderate,Ensure all page content is contained by landmarks
+unicamp,researcher_flow,search_results,skip-link,moderate,Ensure all skip links have a focusable target
+unicamp,researcher_flow,book_details,color-contrast,serious,Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+unicamp,researcher_flow,book_details,landmark-unique,moderate,Ensure landmarks are unique
+unicamp,researcher_flow,book_details,link-name,serious,Ensure links have discernible text
+unicamp,researcher_flow,book_details,region,moderate,Ensure all page content is contained by landmarks
+unicamp,researcher_flow,book_details,skip-link,moderate,Ensure all skip links have a focusable target
+ufmg,candidate_flow,homepage,color-contrast,serious,Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+ufmg,candidate_flow,homepage,landmark-unique,moderate,Ensure landmarks are unique
+ufmg,candidate_flow,admission_page,color-contrast,serious,Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+ufmg,candidate_flow,admission_page,landmark-unique,moderate,Ensure landmarks are unique
+ufmg,candidate_flow,admission_page,region,moderate,Ensure all page content is contained by landmarks
+ufmg,candidate_flow,edital_page,color-contrast,serious,Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+ufmg,candidate_flow,edital_page,landmark-unique,moderate,Ensure landmarks are unique
+ufmg,candidate_flow,edital_page,region,moderate,Ensure all page content is contained by landmarks
+ufmg,researcher_flow,library_home,aria-prohibited-attr,serious,Ensure ARIA attributes are not prohibited for an element's role
+ufmg,researcher_flow,library_home,button-name,critical,Ensure buttons have discernible text
+ufmg,researcher_flow,library_home,color-contrast,serious,Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+ufmg,researcher_flow,library_home,landmark-one-main,moderate,Ensure the document has a main landmark
+ufmg,researcher_flow,library_home,landmark-unique,moderate,Ensure landmarks are unique
+ufmg,researcher_flow,library_home,list,serious,Ensure that lists are structured correctly
+ufmg,researcher_flow,library_home,listitem,serious,Ensure <li> elements are used semantically
+ufmg,researcher_flow,library_home,page-has-heading-one,moderate,"Ensure that the page, or at least one of its frames contains a level-one heading"
+ufmg,researcher_flow,library_home,region,moderate,Ensure all page content is contained by landmarks
+ufmg,researcher_flow,library_home,select-name,critical,Ensure select element has an accessible name
+ufmg,researcher_flow,validation_error_state,aria-prohibited-attr,serious,Ensure ARIA attributes are not prohibited for an element's role
+ufmg,researcher_flow,validation_error_state,button-name,critical,Ensure buttons have discernible text
+ufmg,researcher_flow,validation_error_state,color-contrast,serious,Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+ufmg,researcher_flow,validation_error_state,landmark-one-main,moderate,Ensure the document has a main landmark
+ufmg,researcher_flow,validation_error_state,landmark-unique,moderate,Ensure landmarks are unique
+ufmg,researcher_flow,validation_error_state,list,serious,Ensure that lists are structured correctly
+ufmg,researcher_flow,validation_error_state,listitem,serious,Ensure <li> elements are used semantically
+ufmg,researcher_flow,validation_error_state,page-has-heading-one,moderate,"Ensure that the page, or at least one of its frames contains a level-one heading"
+ufmg,researcher_flow,validation_error_state,region,moderate,Ensure all page content is contained by landmarks
+ufmg,researcher_flow,validation_error_state,select-name,critical,Ensure select element has an accessible name
+ufmg,researcher_flow,search_results,aria-dialog-name,serious,Ensure every ARIA dialog and alertdialog node has an accessible name
+ufmg,researcher_flow,search_results,aria-prohibited-attr,serious,Ensure ARIA attributes are not prohibited for an element's role
+ufmg,researcher_flow,search_results,button-name,critical,Ensure buttons have discernible text
+ufmg,researcher_flow,search_results,color-contrast,serious,Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+ufmg,researcher_flow,search_results,landmark-unique,moderate,Ensure landmarks are unique
+ufmg,researcher_flow,search_results,list,serious,Ensure that lists are structured correctly
+ufmg,researcher_flow,search_results,listitem,serious,Ensure <li> elements are used semantically
+ufmg,researcher_flow,search_results,region,moderate,Ensure all page content is contained by landmarks
+ufmg,researcher_flow,search_results,select-name,critical,Ensure select element has an accessible name
+ufmg,researcher_flow,book_details,aria-prohibited-attr,serious,Ensure ARIA attributes are not prohibited for an element's role
+ufmg,researcher_flow,book_details,button-name,critical,Ensure buttons have discernible text
+ufmg,researcher_flow,book_details,color-contrast,serious,Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+ufmg,researcher_flow,book_details,landmark-one-main,moderate,Ensure the document has a main landmark
+ufmg,researcher_flow,book_details,landmark-unique,moderate,Ensure landmarks are unique
+ufmg,researcher_flow,book_details,list,serious,Ensure that lists are structured correctly
+ufmg,researcher_flow,book_details,page-has-heading-one,moderate,"Ensure that the page, or at least one of its frames contains a level-one heading"
+ufmg,researcher_flow,book_details,region,moderate,Ensure all page content is contained by landmarks
+ufmg,researcher_flow,book_details,select-name,critical,Ensure select element has an accessible name
+ufrgs,candidate_flow,homepage,color-contrast,serious,Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+ufrgs,candidate_flow,homepage,empty-heading,minor,Ensure headings have discernible text
+ufrgs,candidate_flow,homepage,image-alt,critical,Ensure <img> elements have alternative text or a role of none or presentation
+ufrgs,candidate_flow,homepage,landmark-unique,moderate,Ensure landmarks are unique
+ufrgs,candidate_flow,homepage,link-name,serious,Ensure links have discernible text
+ufrgs,candidate_flow,homepage,list,serious,Ensure that lists are structured correctly
+ufrgs,candidate_flow,homepage,listitem,serious,Ensure <li> elements are used semantically
+ufrgs,candidate_flow,homepage,meta-viewport,moderate,"Ensure <meta name=""viewport""> does not disable text scaling and zooming"
+ufrgs,candidate_flow,homepage,region,moderate,Ensure all page content is contained by landmarks
+ufrgs,candidate_flow,homepage,skip-link,moderate,Ensure all skip links have a focusable target
+ufrgs,candidate_flow,homepage,tabindex,serious,Ensure tabindex attribute values are not greater than 0
+ufrgs,candidate_flow,admission_page,frame-title,serious,Ensure <iframe> and <frame> elements have an accessible name
+ufrgs,candidate_flow,admission_page,link-name,serious,Ensure links have discernible text
+ufrgs,candidate_flow,admission_page,page-has-heading-one,moderate,"Ensure that the page, or at least one of its frames contains a level-one heading"
+ufrgs,candidate_flow,admission_page,region,moderate,Ensure all page content is contained by landmarks
+ufrgs,candidate_flow,edital_page,color-contrast,serious,Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+ufrgs,candidate_flow,edital_page,frame-title,serious,Ensure <iframe> and <frame> elements have an accessible name
+ufrgs,candidate_flow,edital_page,link-name,serious,Ensure links have discernible text
+ufrgs,candidate_flow,edital_page,page-has-heading-one,moderate,"Ensure that the page, or at least one of its frames contains a level-one heading"
+ufrgs,candidate_flow,edital_page,region,moderate,Ensure all page content is contained by landmarks
+ufrgs,researcher_flow,library_home,aria-allowed-role,minor,Ensure role attribute has an appropriate value for the element
+ufrgs,researcher_flow,library_home,button-name,critical,Ensure buttons have discernible text
+ufrgs,researcher_flow,library_home,color-contrast,serious,Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+ufrgs,researcher_flow,library_home,link-name,serious,Ensure links have discernible text
+ufrgs,researcher_flow,library_home,page-has-heading-one,moderate,"Ensure that the page, or at least one of its frames contains a level-one heading"
+ufrgs,researcher_flow,library_home,presentation-role-conflict,minor,Ensure elements marked as presentational do not have global ARIA or tabindex so that all screen readers ignore them
+ufrgs,researcher_flow,validation_error_state,aria-allowed-role,minor,Ensure role attribute has an appropriate value for the element
+ufrgs,researcher_flow,validation_error_state,button-name,critical,Ensure buttons have discernible text
+ufrgs,researcher_flow,validation_error_state,color-contrast,serious,Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+ufrgs,researcher_flow,validation_error_state,link-name,serious,Ensure links have discernible text
+ufrgs,researcher_flow,validation_error_state,presentation-role-conflict,minor,Ensure elements marked as presentational do not have global ARIA or tabindex so that all screen readers ignore them
+ufrgs,researcher_flow,search_results,aria-allowed-role,minor,Ensure role attribute has an appropriate value for the element
+ufrgs,researcher_flow,search_results,button-name,critical,Ensure buttons have discernible text
+ufrgs,researcher_flow,search_results,color-contrast,serious,Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+ufrgs,researcher_flow,search_results,link-name,serious,Ensure links have discernible text
+ufrgs,researcher_flow,search_results,presentation-role-conflict,minor,Ensure elements marked as presentational do not have global ARIA or tabindex so that all screen readers ignore them
+ufrgs,researcher_flow,book_details,aria-allowed-role,minor,Ensure role attribute has an appropriate value for the element
+ufrgs,researcher_flow,book_details,button-name,critical,Ensure buttons have discernible text
+ufrgs,researcher_flow,book_details,color-contrast,serious,Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+ufrgs,researcher_flow,book_details,link-name,serious,Ensure links have discernible text
+ufrgs,researcher_flow,book_details,presentation-role-conflict,minor,Ensure elements marked as presentational do not have global ARIA or tabindex so that all screen readers ignore them
+ufv,candidate_flow,homepage,button-name,critical,Ensure buttons have discernible text
+ufv,candidate_flow,homepage,frame-title,serious,Ensure <iframe> and <frame> elements have an accessible name
+ufv,candidate_flow,homepage,landmark-one-main,moderate,Ensure the document has a main landmark
+ufv,candidate_flow,homepage,landmark-unique,moderate,Ensure landmarks are unique
+ufv,candidate_flow,homepage,link-name,serious,Ensure links have discernible text
+ufv,candidate_flow,homepage,meta-viewport,moderate,"Ensure <meta name=""viewport""> does not disable text scaling and zooming"
+ufv,candidate_flow,homepage,page-has-heading-one,moderate,"Ensure that the page, or at least one of its frames contains a level-one heading"
+ufv,candidate_flow,homepage,region,moderate,Ensure all page content is contained by landmarks
+ufv,candidate_flow,admission_page,button-name,critical,Ensure buttons have discernible text
+ufv,candidate_flow,admission_page,empty-heading,minor,Ensure headings have discernible text
+ufv,candidate_flow,admission_page,heading-order,moderate,Ensure the order of headings is semantically correct
+ufv,candidate_flow,admission_page,landmark-unique,moderate,Ensure landmarks are unique
+ufv,candidate_flow,admission_page,link-in-text-block,serious,Ensure links are distinguished from surrounding text in a way that does not rely on color
+ufv,candidate_flow,admission_page,link-name,serious,Ensure links have discernible text
+ufv,candidate_flow,admission_page,meta-viewport,moderate,"Ensure <meta name=""viewport""> does not disable text scaling and zooming"
+ufv,candidate_flow,admission_page,region,moderate,Ensure all page content is contained by landmarks
+ufv,candidate_flow,edital_page,button-name,critical,Ensure buttons have discernible text
+ufv,candidate_flow,edital_page,empty-heading,minor,Ensure headings have discernible text
+ufv,candidate_flow,edital_page,heading-order,moderate,Ensure the order of headings is semantically correct
+ufv,candidate_flow,edital_page,landmark-unique,moderate,Ensure landmarks are unique
+ufv,candidate_flow,edital_page,link-in-text-block,serious,Ensure links are distinguished from surrounding text in a way that does not rely on color
+ufv,candidate_flow,edital_page,link-name,serious,Ensure links have discernible text
+ufv,candidate_flow,edital_page,meta-viewport,moderate,"Ensure <meta name=""viewport""> does not disable text scaling and zooming"
+ufv,candidate_flow,edital_page,region,moderate,Ensure all page content is contained by landmarks
+ufv,researcher_flow,library_home,aria-prohibited-attr,serious,Ensure ARIA attributes are not prohibited for an element's role
+ufv,researcher_flow,library_home,button-name,critical,Ensure buttons have discernible text
+ufv,researcher_flow,library_home,color-contrast,serious,Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+ufv,researcher_flow,library_home,landmark-one-main,moderate,Ensure the document has a main landmark
+ufv,researcher_flow,library_home,landmark-unique,moderate,Ensure landmarks are unique
+ufv,researcher_flow,library_home,list,serious,Ensure that lists are structured correctly
+ufv,researcher_flow,library_home,page-has-heading-one,moderate,"Ensure that the page, or at least one of its frames contains a level-one heading"
+ufv,researcher_flow,library_home,region,moderate,Ensure all page content is contained by landmarks
+ufv,researcher_flow,library_home,select-name,critical,Ensure select element has an accessible name
+ufv,researcher_flow,validation_error_state,aria-prohibited-attr,serious,Ensure ARIA attributes are not prohibited for an element's role
+ufv,researcher_flow,validation_error_state,button-name,critical,Ensure buttons have discernible text
+ufv,researcher_flow,validation_error_state,color-contrast,serious,Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+ufv,researcher_flow,validation_error_state,landmark-one-main,moderate,Ensure the document has a main landmark
+ufv,researcher_flow,validation_error_state,landmark-unique,moderate,Ensure landmarks are unique
+ufv,researcher_flow,validation_error_state,list,serious,Ensure that lists are structured correctly
+ufv,researcher_flow,validation_error_state,page-has-heading-one,moderate,"Ensure that the page, or at least one of its frames contains a level-one heading"
+ufv,researcher_flow,validation_error_state,region,moderate,Ensure all page content is contained by landmarks
+ufv,researcher_flow,validation_error_state,select-name,critical,Ensure select element has an accessible name
+ufv,researcher_flow,search_results,aria-prohibited-attr,serious,Ensure ARIA attributes are not prohibited for an element's role
+ufv,researcher_flow,search_results,button-name,critical,Ensure buttons have discernible text
+ufv,researcher_flow,search_results,color-contrast,serious,Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+ufv,researcher_flow,search_results,image-redundant-alt,minor,Ensure image alternative is not repeated as text
+ufv,researcher_flow,search_results,label,critical,Ensure every form element has a label
+ufv,researcher_flow,search_results,landmark-one-main,moderate,Ensure the document has a main landmark
+ufv,researcher_flow,search_results,landmark-unique,moderate,Ensure landmarks are unique
+ufv,researcher_flow,search_results,list,serious,Ensure that lists are structured correctly
+ufv,researcher_flow,search_results,page-has-heading-one,moderate,"Ensure that the page, or at least one of its frames contains a level-one heading"
+ufv,researcher_flow,search_results,region,moderate,Ensure all page content is contained by landmarks
+ufv,researcher_flow,search_results,select-name,critical,Ensure select element has an accessible name
+ufv,researcher_flow,book_details,aria-prohibited-attr,serious,Ensure ARIA attributes are not prohibited for an element's role
+ufv,researcher_flow,book_details,button-name,critical,Ensure buttons have discernible text
+ufv,researcher_flow,book_details,color-contrast,serious,Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds
+ufv,researcher_flow,book_details,image-alt,critical,Ensure <img> elements have alternative text or a role of none or presentation
+ufv,researcher_flow,book_details,landmark-one-main,moderate,Ensure the document has a main landmark
+ufv,researcher_flow,book_details,landmark-unique,moderate,Ensure landmarks are unique
+ufv,researcher_flow,book_details,list,serious,Ensure that lists are structured correctly
+ufv,researcher_flow,book_details,page-has-heading-one,moderate,"Ensure that the page, or at least one of its frames contains a level-one heading"
+ufv,researcher_flow,book_details,region,moderate,Ensure all page content is contained by landmarks
+ufv,researcher_flow,book_details,select-name,critical,Ensure select element has an accessible name
